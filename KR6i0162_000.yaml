@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0162/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 私呵昧經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T14/T14n0532.xml
+    old_id: T14n0532
+hash: sha256:1651fc63833f7e3baa81b53ca604276fb010c7eb8916436b1865402877329eb5

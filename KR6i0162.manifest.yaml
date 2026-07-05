@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0162_000.yaml, hash: 'sha256:1651fc63833f7e3baa81b53ca604276fb010c7eb8916436b1865402877329eb5'}
-  - {seq: 1, filename: KR6i0162_001.yaml, hash: 'sha256:c4aadd0b18c2991b601f71869e324a462a2a7465a070e5745027714f30845b0d'}
+  - {seq: 1, filename: KR6i0162_001.yaml, hash: 'sha256:c55c5c4bb0f5f4e1fbe7dbf75caff6c4392e1fcf9e9145a3f4939d15c693008c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0162_001.markers.yaml, hash: 'sha256:c9041ece5cb60411163954707253e00a5162b17fa83afd4f9b4a25a8c1186ac0'}
+  - {seq: 0, role: markers, filename: assets/KR6i0162_000.markers.yaml, hash: 'sha256:b992cbaf980400639a0c405c32f1e5752dff8469f42c63293e11e5ca41ba8d92'}
+  - {seq: 1, role: markers, filename: assets/KR6i0162_001.markers.yaml, hash: 'sha256:655d9f566c5acb505827fba2cb488f70767aeee2ed830f2726335a1c972523ec'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 私呵昧經一名菩薩道樹
   type: juan
   level: 1
-hash: sha256:1b2cdb3ebee28a20f3d7f64a320a82720359409a09946c5fd756c5f12970d8f5
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:702c967f128f473c3bb8e9b1c66ca1aea59df8ddc2060fd03caf87090e6b91ed

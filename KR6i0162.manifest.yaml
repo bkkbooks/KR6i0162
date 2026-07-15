@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0162/v1
 canonical_location: https://kanripo.org/bkk/KR6i0162/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 私呵昧經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0162_000.yaml, hash: 'sha256:1651fc63833f7e3baa81b53ca604276fb010c7eb8916436b1865402877329eb5'}
-  - {seq: 1, filename: KR6i0162_001.yaml, hash: 'sha256:c55c5c4bb0f5f4e1fbe7dbf75caff6c4392e1fcf9e9145a3f4939d15c693008c'}
+  - {seq: 1, filename: KR6i0162_001.yaml, hash: 'sha256:8f13b2ad20d0d5cc7bd2fa7caf1c71618cb00bba564c973124e890d4cf2ab70b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0162_000.markers.yaml, hash: 'sha256:b992cbaf980400639a0c405c32f1e5752dff8469f42c63293e11e5ca41ba8d92'}
-  - {seq: 1, role: markers, filename: assets/KR6i0162_001.markers.yaml, hash: 'sha256:655d9f566c5acb505827fba2cb488f70767aeee2ed830f2726335a1c972523ec'}
+  - {seq: 1, role: markers, filename: assets/KR6i0162_001.markers.yaml, hash: 'sha256:53614710d83d0bb1206bdb37466696450430bd903e5d939ec7103aa6849a5a36'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 私呵昧經一名菩薩道樹
   type: juan
   level: 1
-hash: sha256:702c967f128f473c3bb8e9b1c66ca1aea59df8ddc2060fd03caf87090e6b91ed
+hash: sha256:46fbe545409d7fdaf37995433eeeea96ad1dc56f5cdd7567fbd8469300f2c2cc
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
